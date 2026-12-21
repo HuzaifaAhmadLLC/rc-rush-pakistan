@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | RC Rush Pakistan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner"><span>🇵🇰 Nationwide Delivery Across Pakistan</span><span class="topbar-right">COD Available • Bank Transfer</span></div></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-mark">RC</span><span class="brand-text">RUSH<span class="brand-accent">PK</span></span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a href="shop.html">Shop RC Cars</a><a href="about.html">About</a><a href="contact.html" class="active">Contact</a><a href="track-order.html">Track Order</a><a href="admin/index.html" class="admin-link">Admin</a>
+      </nav>
+      <div class="nav-actions"><a class="cart-btn" href="cart.html"><span class="cart-icon">🛒</span><span>Cart</span><span class="cart-count" id="cartCount">0</span></a></div>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Home</a> / Contact</div>
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h1>CONTACT US</h1>
+      <p>Questions about RC cars, orders, or bank transfer? We're here to help.</p>
+    </div>
+  </section>
+  <div class="container info-grid">
+    <div class="info-card"><div class="icon">📞</div><h3>Phone</h3><p>+92 300 1234567</p><p style="margin-top:6px;color:#888;">Mon–Sat, 10am–7pm</p></div>
+    <div class="info-card"><div class="icon">💬</div><h3>WhatsApp</h3><p><a href="https://wa.me/923001234567" target="_blank" style="color:var(--accent);font-weight:700;">+92 300 1234567</a></p><p style="margin-top:6px;color:#888;">Fastest response</p></div>
+    <div class="info-card"><div class="icon">✉️</div><h3>Email</h3><p>support@rcrush.pk</p><p style="margin-top:6px;color:#888;">We reply within 24 hours</p></div>
+  </div>
+  <div class="container content-panel" style="padding-top:10px;">
+    <div class="prose">
+      <h3>Send a Message</h3>
+      <form id="contactForm">
+        <div class="form-grid">
+          <div class="field"><label for="cName">Name</label><input class="input" id="cName" required placeholder="Your name"></div>
+          <div class="field"><label for="cPhone">Phone</label><input class="input" id="cPhone" placeholder="03xx xxxxxxx"></div>
+          <div class="field full"><label for="cMsg">Message</label><textarea class="input" id="cMsg" rows="5" required placeholder="How can we help?"></textarea></div>
+        </div>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+      </form>
+      <div id="contactResult" style="margin-top:14px;"></div>
+    </div>
+  </div>
+  <footer class="footer"><div class="container footer-bottom"><span>© 2026 RC Rush Pakistan.</span><span>COD • Bank Transfer</span></div></footer>
+  <a class="whatsapp-float" href="https://wa.me/923001234567" target="_blank" aria-label="WhatsApp">💬</a>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

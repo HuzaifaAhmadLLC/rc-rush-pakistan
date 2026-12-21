@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | RC Rush Pakistan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body class="admin-shell">
+  <div class="admin-top">
+    <div class="container admin-top-inner">
+      <div class="brand"><span class="brand-mark">RC</span><span class="brand-text">RUSH<span class="brand-accent">PK</span></span></div>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+        <span style="font-size:13px;color:#c7ced5;">Local Test Dashboard</span>
+        <a class="btn btn-secondary btn-small" href="../index.html">View Store</a>
+        <button class="btn btn-primary btn-small" id="adminLogout">Logout</button>
+      </div>
+    </div>
+  </div>
+  <div class="admin-layout">
+    <aside class="admin-side">
+      <a href="#overview" class="active" data-tab="overview">Overview</a>
+      <a href="#orders" data-tab="orders">Orders</a>
+      <a href="#products" data-tab="products">Products</a>
+      <a href="#payments" data-tab="payments">Payment Settings</a>
+    </aside>
+    <main class="admin-main">
+      <section id="tab-overview" class="admin-tab">
+        <p class="eyebrow">DASHBOARD</p>
+        <h2 style="font-family:'Bebas Neue',sans-serif;font-size:52px;line-height:.95;margin:0 0 18px;">STORE OVERVIEW</h2>
+        <div class="stats">
+          <div class="stat"><div class="label">Total Orders</div><div class="value" id="statOrders">0</div></div>
+          <div class="stat"><div class="label">Pending / Awaiting</div><div class="value" id="statPending">0</div></div>
+          <div class="stat"><div class="label">Revenue (Test)</div><div class="value" id="statRevenue">Rs. 0</div></div>
+          <div class="stat"><div class="label">Products</div><div class="value" id="statProducts">0</div></div>
+        </div>
+        <div class="panel">
+          <h3>Recent Orders</h3>
+          <div class="table-wrap"><table class="admin-table"><thead><tr><th>Order ID</th><th>Date</th><th>Customer</th><th>Payment</th><th>Total</th><th>Status</th></tr></thead><tbody id="recentOrdersBody"></tbody></table></div>
+        </div>
+      </section>
+
+      <section id="tab-orders" class="admin-tab" style="display:none;">
+        <div style="display:flex;justify-content:space-between;gap:12px;align-items:end;flex-wrap:wrap;margin-bottom:16px;">
+          <div><p class="eyebrow">ORDERS</p><h2 style="font-family:'Bebas Neue',sans-serif;font-size:52px;line-height:.95;margin:0;">ORDERS</h2></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <select class="input" id="orderStatusFilter" style="width:auto;min-width:180px;">
+              <option value="all">All statuses</option>
+              <option value="Pending (COD)">Pending (COD)</option>
+              <option value="Awaiting Payment">Awaiting Payment</option>
+              <option value="Confirmed">Confirmed</option>
+              <option value="Shipped">Shipped</option>
+              <option value="Delivered">Delivered</option>
+              <option value="Cancelled">Cancelled</option>
+            </select>
+            <button class="btn btn-outline" id="exportOrdersBtn" style="color:#222;border-color:#d8d2ca;">Export JSON</button>
+            <button class="btn btn-outline" id="clearOrdersBtn" style="color:#b42318;border-color:#f0c9c5;">Clear Test Orders</button>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="table-wrap">
+            <table class="admin-table">
+              <thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Payment</th><th>Total</th><th>Status</th><th>Action</th></tr></thead>
+              <tbody id="ordersBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-products" class="admin-tab" style="display:none;">
+        <p class="eyebrow">CATALOG</p>
+        <h2 style="font-family:'Bebas Neue',sans-serif;font-size:52px;line-height:.95;margin:0 0 18px;">RC CAR PRODUCTS</h2>
+        <div class="panel">
+          <p style="margin-top:0;color:#666;font-size:14px;">Ye products local catalog file (<code>js/products.js</code>) se aa rahe hain. Live backend mein yeh CRUD banega.</p>
+          <div class="table-wrap">
+            <table class="admin-table">
+              <thead><tr><th>ID</th><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Rating</th></tr></thead>
+              <tbody id="productsBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-payments" class="admin-tab" style="display:none;">
+        <p class="eyebrow">SETTINGS</p>
+        <h2 style="font-family:'Bebas Neue',sans-serif;font-size:52px;line-height:.95;margin:0 0 18px;">PAYMENT SETTINGS</h2>
+        <div class="panel" style="max-width:760px;">
+          <div class="notice"><strong>Local demo only.</strong> Yeh settings browser mein save hoti hain. Production mein secure backend/admin panel use hoga.</div>
+          <div class="form-grid">
+            <div class="field"><label>Bank Name</label><input class="input" id="bankName"></div>
+            <div class="field"><label>Account Title</label><input class="input" id="accountTitle"></div>
+            <div class="field"><label>Account Number</label><input class="input" id="accountNumber"></div>
+            <div class="field"><label>IBAN</label><input class="input" id="iban"></div>
+            <div class="field"><label>WhatsApp Number</label><input class="input" id="waNumber"></div>
+            <div class="field"><label>COD Enabled</label>
+              <select class="input" id="codEnabled"><option value="yes">Yes</option><option value="no">No</option></select>
+            </div>
+          </div>
+          <button class="btn btn-primary" id="savePaymentSettings">Save Settings</button>
+          <span id="settingsSaved" style="margin-left:10px;color:#1f8f5f;font-size:13px;"></span>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="../js/products.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

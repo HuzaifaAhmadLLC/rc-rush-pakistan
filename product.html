@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product | RC Rush Pakistan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner"><span>🇵🇰 Nationwide Delivery Across Pakistan</span><span class="topbar-right">COD Available • Bank Transfer</span></div></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-mark">RC</span><span class="brand-text">RUSH<span class="brand-accent">PK</span></span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a href="shop.html" class="active">Shop RC Cars</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="track-order.html">Track Order</a><a href="admin/index.html" class="admin-link">Admin</a>
+      </nav>
+      <div class="nav-actions"><a class="cart-btn" href="cart.html"><span class="cart-icon">🛒</span><span>Cart</span><span class="cart-count" id="cartCount">0</span></a></div>
+    </div>
+  </header>
+
+  <div class="container" style="padding-top:20px;">
+    <div class="breadcrumbs"><a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <span id="pdBreadcrumb">Product</span></div>
+  </div>
+
+  <div class="container product-detail" id="productDetail">
+    <div>
+      <div class="gallery-main"><img id="pdMainImg" src="" alt="RC Car"></div>
+      <div class="gallery-thumbs" id="pdThumbs"></div>
+    </div>
+    <div>
+      <div class="pd-cat" id="pdCategory">RC Car</div>
+      <h1 class="pd-title" id="pdTitle">Loading...</h1>
+      <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:6px;">
+        <span class="rating" id="pdRating">★★★★★</span>
+        <span id="pdStock" style="font-size:13px;font-weight:700;color:#1f8f5f;">In Stock</span>
+      </div>
+      <div class="pd-price" id="pdPrice">Rs. 0</div>
+      <p class="pd-desc" id="pdDesc"></p>
+      <div class="pd-specs" id="pdSpecs"></div>
+      <div style="margin:18px 0;">
+        <h4 style="margin:0 0 10px;">Key Features</h4>
+        <ul id="pdFeatures" style="margin:0;padding-left:18px;color:#575f67;display:grid;gap:8px;"></ul>
+      </div>
+      <div class="qty-row">
+        <span style="font-weight:600;font-size:14px;">Quantity:</span>
+        <div class="qty">
+          <button id="qtyMinus" type="button">−</button>
+          <input id="pdQty" type="number" value="1" min="1" max="10">
+          <button id="qtyPlus" type="button">+</button>
+        </div>
+      </div>
+      <div class="pd-actions">
+        <button class="btn btn-primary" id="pdAddCart">Add to Cart</button>
+        <button class="btn btn-dark" id="pdBuyNow">Buy Now</button>
+      </div>
+      <div class="pd-note"><strong>Payment:</strong> Cash on Delivery (COD) or Bank Transfer. <br><strong>Delivery:</strong> Nationwide across Pakistan. Free shipping on orders over Rs. 10,000.</div>
+    </div>
+  </div>
+
+  <section class="section section-dark" style="padding-top:50px;">
+    <div class="container">
+      <div class="section-head">
+        <div><p class="eyebrow">YOU MAY ALSO LIKE</p><h2>RELATED RC CARS</h2></div>
+        <a class="link-arrow" href="shop.html">View all →</a>
+      </div>
+      <div class="product-grid" id="relatedGrid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-bottom"><span>© 2026 RC Rush Pakistan.</span><span>COD • Bank Transfer</span></div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/923001234567" target="_blank" aria-label="WhatsApp">💬</a>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

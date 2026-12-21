@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart | RC Rush Pakistan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner"><span>🇵🇰 Nationwide Delivery Across Pakistan</span><span class="topbar-right">COD Available • Bank Transfer</span></div></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-mark">RC</span><span class="brand-text">RUSH<span class="brand-accent">PK</span></span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a href="shop.html">Shop RC Cars</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="track-order.html">Track Order</a><a href="admin/index.html" class="admin-link">Admin</a>
+      </nav>
+      <div class="nav-actions"><a class="cart-btn" href="cart.html"><span class="cart-icon">🛒</span><span>Cart</span><span class="cart-count" id="cartCount">0</span></a></div>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Home</a> / Cart</div>
+      <p class="eyebrow">YOUR CART</p>
+      <h1>SHOPPING CART</h1>
+      <p>Review your RC cars before checkout.</p>
+    </div>
+  </section>
+  <div class="container cart-layout" id="cartPage">
+    <div class="panel">
+      <h3>Cart Items</h3>
+      <div id="cartItems"></div>
+    </div>
+    <div class="panel" id="cartSummary"></div>
+  </div>
+  <footer class="footer"><div class="container footer-bottom"><span>© 2026 RC Rush Pakistan.</span><span>COD • Bank Transfer</span></div></footer>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

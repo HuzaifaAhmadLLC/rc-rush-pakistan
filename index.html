@@ -1,0 +1,259 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RC Rush Pakistan | Premium RC Cars</title>
+  <meta name="description" content="Pakistan's RC car store for high-speed remote control cars. Cash on Delivery and Bank Transfer available nationwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>🇵🇰 Nationwide Delivery Across Pakistan</span>
+      <span class="topbar-right">COD Available • Bank Transfer • WhatsApp Support</span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">RC</span>
+        <span class="brand-text">RUSH<span class="brand-accent">PK</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop RC Cars</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="track-order.html">Track Order</a>
+        <a href="admin/index.html" class="admin-link">Admin</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="cart-btn" href="cart.html" aria-label="Cart">
+          <span class="cart-icon">🛒</span>
+          <span>Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">PAKISTAN'S RC CAR SPECIALIST</p>
+        <h1>REAL SPEED.<br><span class="text-accent">REAL CONTROL.</span></h1>
+        <p class="hero-lead">Premium remote control cars for kids, collectors, and off-road thrill seekers. Built for Pakistani roads, rooftops, and weekend racing. <strong>Cash on Delivery</strong> and <strong>Bank Transfer</strong> available.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="shop.html">Shop RC Cars</a>
+          <a class="btn btn-secondary" href="#best-sellers">View Best Sellers</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item"><span class="trust-icon">📦</span><div><strong>COD Available</strong><small>Pay when it arrives</small></div></div>
+          <div class="trust-item"><span class="trust-icon">🏦</span><div><strong>Bank Transfer</strong><small>Secure manual confirmation</small></div></div>
+          <div class="trust-item"><span class="trust-icon">🔧</span><div><strong>Tested Before Dispatch</strong><small>Quality checked</small></div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-tag">BEST FOR OFF-ROAD</div>
+          <img src="https://images.unsplash.com/photo-1594787318286-3d835c1d207f?q=80&w=1200&auto=format&fit=crop" alt="Red RC off-road car" class="hero-image" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="image-fallback hero-fallback" style="display:none;"><div class="fallback-car">🏎️</div><p>RC Rock Crawler</p></div>
+          <div class="hero-card-bottom">
+            <div>
+              <div class="hero-card-name">Thunder Rock Crawler 4x4</div>
+              <div class="hero-card-price">Rs. 8,500</div>
+            </div>
+            <a href="product.html?id=rc-001" class="btn btn-small btn-primary">View</a>
+          </div>
+        </div>
+        <div class="floating-badge badge-a">4x4 POWER</div>
+        <div class="floating-badge badge-b">2.4GHz</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section categories">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">SHOP BY TYPE</p>
+          <h2>CHOOSE YOUR RC STYLE</h2>
+        </div>
+        <p class="section-sub">Only RC cars — picked for Pakistani buyers who want speed, durability, and value.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="shop.html?category=off-road">
+          <div class="cat-icon">⛰️</div>
+          <h3>Off-Road & Rock Crawlers</h3>
+          <p>Climb, crawl, and conquer rough surfaces.</p>
+        </a>
+        <a class="category-card" href="shop.html?category=drift">
+          <div class="cat-icon">💨</div>
+          <h3>Drift & Racing Cars</h3>
+          <p>High speed control for smooth surfaces.</p>
+        </a>
+        <a class="category-card" href="shop.html?category=monster">
+          <div class="cat-icon">🔥</div>
+          <h3>Monster Trucks</h3>
+          <p>Big wheels, bold looks, serious fun.</p>
+        </a>
+        <a class="category-card" href="shop.html?category=stunt">
+          <div class="cat-icon">🔄</div>
+          <h3>Stunt & 360 Cars</h3>
+          <p>Flips, spins, and crowd-pleasing moves.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="best-sellers">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">BEST SELLERS</p>
+          <h2>TOP RC CARS IN PAKISTAN</h2>
+        </div>
+        <a class="link-arrow" href="shop.html">See all products →</a>
+      </div>
+      <div class="product-grid" id="bestSellerGrid">
+        <!-- rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <section class="section why">
+    <div class="container why-grid">
+      <div class="why-media">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=1200&auto=format&fit=crop" alt="RC car action" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="image-fallback why-fallback" style="display:none;"><span>🏁</span></div>
+      </div>
+      <div class="why-copy">
+        <p class="eyebrow">WHY RC RUSH PK</p>
+        <h2>MADE FOR THE PAKISTANI MARKET</h2>
+        <p class="section-sub" style="margin-bottom:24px;">We focus on one thing: RC cars that deliver fun, quality, and value. No random toys — just the good stuff.</p>
+        <div class="why-list">
+          <div class="why-item"><div class="why-num">01</div><div><h4>Cash on Delivery</h4><p>Order with confidence. Pay when your RC car arrives at your doorstep.</p></div></div>
+          <div class="why-item"><div class="why-num">02</div><div><h4>Bank Transfer Option</h4><p>Prefer advance payment? Transfer to our bank account and share receipt on WhatsApp.</p></div></div>
+          <div class="why-item"><div class="why-num">03</div><div><h4>Nationwide Delivery</h4><p>We deliver to Karachi, Lahore, Islamabad, Rawalpindi, and across Pakistan.</p></div></div>
+          <div class="why-item"><div class="why-num">04</div><div><h4>Quality Checked</h4><p>Every RC car is checked before dispatch so you get a working product.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section payment-strip">
+    <div class="container">
+      <div class="section-head center">
+        <p class="eyebrow">EASY PAYMENT</p>
+        <h2>PAY THE WAY YOU PREFER</h2>
+      </div>
+      <div class="payment-grid">
+        <div class="payment-card">
+          <div class="payment-icon">💵</div>
+          <h3>Cash on Delivery (COD)</h3>
+          <p>Place your order online and pay cash to the rider when your parcel arrives. Simple and trusted across Pakistan.</p>
+          <span class="pill">Most Popular</span>
+        </div>
+        <div class="payment-card">
+          <div class="payment-icon">🏦</div>
+          <h3>Bank Transfer</h3>
+          <p>Transfer payment to our bank account. After checkout, you'll see bank details and can share your payment screenshot on WhatsApp for fast confirmation.</p>
+          <span class="pill pill-outline">Advance Payment</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reviews">
+    <div class="container">
+      <div class="section-head center">
+        <p class="eyebrow">CUSTOMER LOVE</p>
+        <h2>TRUSTED BY RC FANS</h2>
+      </div>
+      <div class="review-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Bohat zabardast RC car hai. Speed bhi achi hai aur battery timing bhi theek. Lahore mein 3 din mein deliver ho gaya."</p>
+          <div class="reviewer"><strong>Ahmed R.</strong><span>Lahore</span></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Mera beta bohat khush hai. Quality achi hai, packing safe thi. COD ka option best hai."</p>
+          <div class="reviewer"><strong>Sana K.</strong><span>Karachi</span></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★☆</div>
+          <p>"Rock crawler ne mitti aur pathar pe bhi acha perform kiya. WhatsApp support responsive thi."</p>
+          <div class="reviewer"><strong>Usman T.</strong><span>Islamabad</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div>
+        <p class="eyebrow">READY TO RACE?</p>
+        <h2>GET YOUR RC CAR DELIVERED ANYWHERE IN PAKISTAN</h2>
+        <p>Order now — pay by Cash on Delivery or Bank Transfer.</p>
+      </div>
+      <a class="btn btn-primary" href="shop.html">Shop Now</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand"><span class="brand-mark">RC</span><span class="brand-text">RUSH<span class="brand-accent">PK</span></span></div>
+        <p class="footer-about">Pakistan's dedicated RC car store. We bring speed, control, and fun to your doorstep with COD and Bank Transfer options.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">Fb</a>
+          <a href="#" aria-label="Instagram">Ig</a>
+          <a href="#" aria-label="WhatsApp">Wa</a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">All RC Cars</a></li>
+          <li><a href="shop.html?category=off-road">Off-Road Crawlers</a></li>
+          <li><a href="shop.html?category=drift">Drift & Racing</a></li>
+          <li><a href="shop.html?category=monster">Monster Trucks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="track-order.html">Track Order</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="admin/index.html">Admin Dashboard</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="contact-list">
+          <li>📍 Lahore, Pakistan</li>
+          <li>📞 +92 300 1234567</li>
+          <li>💬 WhatsApp: +92 300 1234567</li>
+          <li>✉️ support@rcrush.pk</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 RC Rush Pakistan. All rights reserved.</span>
+      <span>Payments: Cash on Delivery • Bank Transfer</span>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/923001234567?text=Hi%20RC%20Rush%20PK%2C%20I%20want%20to%20order%20an%20RC%20car" target="_blank" aria-label="WhatsApp">💬</a>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

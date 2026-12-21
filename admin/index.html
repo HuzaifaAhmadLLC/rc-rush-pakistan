@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Login | RC Rush Pakistan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <div class="login-wrap">
+    <div class="login-card">
+      <a class="brand" href="../index.html" style="margin-bottom:18px;"><span class="brand-mark">RC</span><span class="brand-text" style="color:#111;">RUSH<span class="brand-accent">PK</span></span></a>
+      <p class="eyebrow">BACKEND DASHBOARD (LOCAL TEST)</p>
+      <h1>ADMIN LOGIN</h1>
+      <p>Orders aur products dekhne ke liye login karein.</p>
+      <div class="notice"><strong>Test login:</strong> admin / rcrush123 (local demo only)</div>
+      <form id="adminLoginForm">
+        <div class="field"><label>Username</label><input class="input" id="adminUser" autocomplete="username" required></div>
+        <div class="field"><label>Password</label><input class="input" id="adminPass" type="password" autocomplete="current-password" required></div>
+        <div class="error" id="adminLoginError"></div>
+        <button class="btn btn-primary btn-block" type="submit">Login to Dashboard</button>
+      </form>
+      <p style="margin-top:14px;font-size:12px;color:#777;">Yeh local testing dashboard hai (browser storage based). Live version mein proper backend/auth lagega.</p>
+    </div>
+  </div>
+  <script src="../js/products.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

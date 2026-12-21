@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track Order | RC Rush Pakistan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner"><span>🇵🇰 Nationwide Delivery Across Pakistan</span><span class="topbar-right">COD Available • Bank Transfer</span></div></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-mark">RC</span><span class="brand-text">RUSH<span class="brand-accent">PK</span></span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a href="shop.html">Shop RC Cars</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="track-order.html" class="active">Track Order</a><a href="admin/index.html" class="admin-link">Admin</a>
+      </nav>
+      <div class="nav-actions"><a class="cart-btn" href="cart.html"><span class="cart-icon">🛒</span><span>Cart</span><span class="cart-count" id="cartCount">0</span></a></div>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Home</a> / Track Order</div>
+      <p class="eyebrow">ORDER TRACKING</p>
+      <h1>TRACK YOUR ORDER</h1>
+      <p>Enter your order ID to check status (local test mode).</p>
+    </div>
+  </section>
+  <div class="container content-panel">
+    <div class="prose track-box">
+      <h3>Find Your Order</h3>
+      <p>Order ID aapko checkout ke baad milta hai (example: <strong>RCPK-12345678</strong>).</p>
+      <form id="trackForm" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:14px;">
+        <input class="input" id="orderIdInput" placeholder="Enter Order ID (e.g. RCPK-12345678)" style="flex:1;min-width:240px;" required>
+        <button class="btn btn-primary" type="submit">Track</button>
+      </form>
+      <div id="trackResult" class="track-result"></div>
+      <p style="margin-top:18px;font-size:13px;color:#777;">Note: Is local test version mein orders isi browser ke localStorage mein save hotay hain. Live version mein yeh backend/database se connect hoga.</p>
+    </div>
+  </div>
+  <footer class="footer"><div class="container footer-bottom"><span>© 2026 RC Rush Pakistan.</span><span>COD • Bank Transfer</span></div></footer>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

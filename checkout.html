@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | RC Rush Pakistan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner"><span>🇵🇰 Nationwide Delivery Across Pakistan</span><span class="topbar-right">COD Available • Bank Transfer</span></div></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-mark">RC</span><span class="brand-text">RUSH<span class="brand-accent">PK</span></span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a href="shop.html">Shop RC Cars</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="track-order.html">Track Order</a><a href="admin/index.html" class="admin-link">Admin</a>
+      </nav>
+      <div class="nav-actions"><a class="cart-btn" href="cart.html"><span class="cart-icon">🛒</span><span>Cart</span><span class="cart-count" id="cartCount">0</span></a></div>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Home</a> / <a href="cart.html">Cart</a> / Checkout</div>
+      <p class="eyebrow">SECURE CHECKOUT</p>
+      <h1>CHECKOUT</h1>
+      <p>Cash on Delivery or Bank Transfer — choose what works for you.</p>
+    </div>
+  </section>
+
+  <div class="container checkout-layout" id="checkoutPage">
+    <div class="panel" id="checkoutFormWrap">
+      <h3>Delivery Details</h3>
+      <div class="form-grid">
+        <div class="field"><label for="fullName">Full Name *</label><input class="input" id="fullName" placeholder="Your full name" required></div>
+        <div class="field"><label for="phone">Phone / WhatsApp *</label><input class="input" id="phone" placeholder="03xx xxxxxxx" required></div>
+        <div class="field"><label for="email">Email (optional)</label><input class="input" id="email" type="email" placeholder="you@example.com"></div>
+        <div class="field"><label for="city">City *</label>
+          <select class="input" id="city">
+            <option value="">Select city</option>
+            <option>Karachi</option><option>Lahore</option><option>Islamabad</option><option>Rawalpindi</option>
+            <option>Faisalabad</option><option>Multan</option><option>Peshawar</option><option>Quetta</option>
+            <option>Sialkot</option><option>Gujranwala</option><option>Hyderabad</option><option>Bahawalpur</option>
+            <option>Sargodha</option><option>Sukkur</option><option>Other</option>
+          </select>
+        </div>
+        <div class="field full"><label for="address">Full Address *</label><textarea class="input" id="address" rows="3" placeholder="House / street / area / landmark"></textarea></div>
+        <div class="field full"><label for="note">Order Note (optional)</label><textarea class="input" id="note" rows="2" placeholder="Any delivery instruction"></textarea></div>
+      </div>
+
+      <h3 style="margin-top:24px;">Payment Method</h3>
+      <label class="payment-option active">
+        <input type="radio" name="payment" value="cod" checked>
+        <div>
+          <h4>Cash on Delivery (COD)</h4>
+          <p>Pay in cash when your RC car is delivered to your address. Most popular in Pakistan.</p>
+        </div>
+      </label>
+      <label class="payment-option">
+        <input type="radio" name="payment" value="bank">
+        <div style="width:100%;">
+          <h4>Bank Transfer</h4>
+          <p>Transfer the total amount to our bank account, then share payment screenshot on WhatsApp for confirmation.</p>
+          <div class="bank-details" id="bankDetails">
+            <table>
+              <tr><td>Bank Name</td><td><strong>HBL (Habib Bank Limited)</strong></td></tr>
+              <tr><td>Account Title</td><td><strong>RC Rush Pakistan</strong></td></tr>
+              <tr><td>Account Number</td><td><strong>1234-56789012-03</strong></td></tr>
+              <tr><td>IBAN</td><td><strong>PK00HABB0001234567890123</strong></td></tr>
+              <tr><td>WhatsApp</td><td><strong>+92 300 1234567</strong></td></tr>
+            </table>
+            <p style="margin:10px 0 0;font-size:12px;color:#7a4a1f;">* Bank details are placeholders for local testing. Replace with real account details before going live.</p>
+          </div>
+        </div>
+      </label>
+
+      <div class="error" id="checkoutError"></div>
+      <button class="btn btn-primary btn-block" id="placeOrderBtn" style="margin-top:10px;padding:16px;font-size:16px;">Place Order</button>
+      <p style="font-size:12px;color:#777;margin:12px 0 0;text-align:center;">By placing order you agree to be contacted on phone/WhatsApp for confirmation.</p>
+    </div>
+
+    <div class="panel" id="checkoutSummary"></div>
+  </div>
+
+  <footer class="footer"><div class="container footer-bottom"><span>© 2026 RC Rush Pakistan.</span><span>COD • Bank Transfer</span></div></footer>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
